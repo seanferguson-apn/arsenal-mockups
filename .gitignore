@@ -1,0 +1,11 @@
+node_modules/
+dist/
+*.log
+.DS_Store
+.env
+.env.*
+.hallmark/screens/
+hairline-*-look.png
+hairline-*-blind.png
+hairline-*-motion.png
+*.tsbuildinfo
